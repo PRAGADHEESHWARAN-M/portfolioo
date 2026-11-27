@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Pragadheeshwaran M, Frontend Developer and Graphic Designer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b5f5d"/><stop offset=".5" stop-color="#3a3434"/><stop offset="1" stop-color="#2a2424"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#d9bdb6" stop-opacity="0"/><stop offset=".5" stop-color="#f0d9d3"/><stop offset="1" stop-color="#d9bdb6" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1000" height="260" rx="18" fill="url(#bg)"/>
+<g opacity=".35" fill="#d9bdb6">
+<circle cx="120" cy="60" r="3"><animate attributeName="cy" values="60;40;60" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="300" cy="200" r="2"><animate attributeName="cy" values="200;175;200" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="640" cy="50" r="2.5"><animate attributeName="cy" values="50;75;50" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="860" cy="170" r="3"><animate attributeName="cy" values="170;145;170" dur="5.5s" repeatCount="indefinite"/></circle>
+<circle cx="520" cy="215" r="2"><animate attributeName="cy" values="215;190;215" dur="4.5s" repeatCount="indefinite"/></circle>
+</g>
+<path fill="#d9bdb6" fill-opacity=".14" d="M0 205 C200 170 350 240 550 205 S850 170 1000 205 V260 H0Z"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 205 C200 170 350 240 550 205 S850 170 1000 205 V260 H0Z;M0 215 C200 245 350 175 550 215 S850 245 1000 215 V260 H0Z;M0 205 C200 170 350 240 550 205 S850 170 1000 205 V260 H0Z"/></path>
+<path fill="#f0d9d3" fill-opacity=".1" d="M0 225 C250 200 400 250 600 225 S850 205 1000 230 V260 H0Z"><animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0 225 C250 200 400 250 600 225 S850 205 1000 230 V260 H0Z;M0 232 C250 255 400 205 600 232 S850 250 1000 226 V260 H0Z;M0 225 C250 200 400 250 600 225 S850 205 1000 230 V260 H0Z"/></path>
+<text x="500" y="112" text-anchor="middle" font-family="Impact,'Arial Narrow Bold',sans-serif" font-size="68" letter-spacing="6" fill="#F4EEEC" opacity="0">PRAGADHEESHWARAN M<animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/><animate attributeName="y" from="132" to="112" dur="1.2s" fill="freeze"/></text>
+<rect x="250" y="130" width="500" height="2" fill="url(#ln)"><animate attributeName="width" from="0" to="500" dur="1.4s" fill="freeze"/><animate attributeName="x" from="500" to="250" dur="1.4s" fill="freeze"/></rect>
+<text x="500" y="168" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" letter-spacing="5" fill="#e3d3cf" opacity="0">FRONTEND DEVELOPER · GRAPHIC DESIGNER<animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="1s" fill="freeze"/></text>
+</svg>
